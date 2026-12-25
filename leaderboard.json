@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09T14:24:48.364Z",
+  "updated_at": "2026-12-25T08:58:27.511Z",
   "scores": [
     {
       "player_key": "261688ba6bdd300b2d2b2072df6066d4",
@@ -19,6 +19,12 @@
       "name": "yugi",
       "score": 8,
       "date": "2026-11-27T21:03:39.098Z"
+    },
+    {
+      "player_key": "3d58e62bcb8a9049196d9fd71be5c6ef",
+      "name": "SkullsH",
+      "score": 5,
+      "date": "2026-12-25T08:58:27.511Z"
     },
     {
       "player_key": "b014e3b64ae9bcee43a360612f2867c2",
